@@ -145,7 +145,7 @@ const libraryData = [
     "quality": "UHD 2160p"
   },
   {
-    "id": "Asterix-And-Obelix-Mission-Cleopatra-2",
+    "id": "Asterix-And-Obelix-Mission-Cleopatra",
     "title": "Astérix & Obélix: Mission Cléopâtre",
     "titleRu": "Астерикс и Обеликс: Миссия Клеопатра",
     "year": "2002",
@@ -175,12 +175,12 @@ const libraryData = [
       "Мусс Диуф"
     ],
     "description": "Царица Египта Клеопатра заключает пари с римским императором Юлием Цезарем о том, что её подданные смогут всего за три месяца построить для него грандиозный дворец. Великой чести руководить строительством удостоен архитектор Нумеробис, которого в случае неудачи бросят на растерзание крокодилам. Понимая, что в такие краткие сроки ему не уложиться, Нумеробис вызывает на помощь своего старого друга друида Панорамикса с зельем, дарующим сверхъестественную силу. А весёлые и находчивые друзья Астерикс и Обеликс сопровождают старца в Египет, чтобы помешать проискам Цезаря, не желающего проигрывать Клеопатре.",
-    "poster": "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-Poster.webp",
+    "poster": "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-1.webp",
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-2.webp",
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-3.webp",
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-4.webp"
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-1.webp",
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-2.webp",
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-3.webp",
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-4.webp"
     ],
     "video": {
       "resolution": "3840x1648",
@@ -212,7 +212,7 @@ const libraryData = [
     "quality": "UHD 2160p"
   },
   {
-    "id": "Asterix-and-Obelix-vs-Cesar",
+    "id": "Asterix-And-Obelix-vs-Cesar-2",
     "title": "Asterix et Obelix contre Cesar",
     "titleRu": "Астерикс и Обеликс против Цезаря",
     "year": "1999",
@@ -245,12 +245,12 @@ const libraryData = [
       "Сим"
     ],
     "description": "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
-    "poster": "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
+    "poster": "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-1.webp",
-      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-2.webp",
-      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-3.webp",
-      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-4.webp"
+      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-1.webp",
+      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-2.webp",
+      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-3.webp",
+      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661",
@@ -948,7 +948,7 @@ const libraryData = [
     ]
   },
   {
-    "id": "How-the-Grinch-Stole-Christmas",
+    "id": "How-The-Grinch-Stole-Christmas",
     "title": "How the Grinch Stole Christmas",
     "titleRu": "Гринч — похититель Рождества",
     "year": "2000",
@@ -979,12 +979,12 @@ const libraryData = [
       "Минди Стерлинг"
     ],
     "description": "Жил-был в городе Ктограде человечек, и звали его Гринч. Был он весь зеленый и волосатый, никто его не любил. Обиделся Гринч на ктовичей и ушел жить на одинокую, обдуваемую всеми ветрами гору. Сидел там в своей пещере и злился на весь свет. Больше всего Гринч ненавидел Рождество. В то время, как все население Ктограда веселилось от души, барометр и без того всегда плохого настроения Гринча показывал нечто ужасное. Каждое Рождество становилось для зеленого отшельника страшной пыткой. И вот однажды злобный житель горы решил покончить с этим праздником раз и навсегда. Пока беззаботные ктовичи сладко спали в предпраздничную ночь, вероломный Гринч решил украсть у горожан их Рождество.",
-    "poster": "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-Poster.webp",
+    "poster": "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-Poster.webp",
     "screenshots": [
-      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-1.webp",
-      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-2.webp",
-      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-3.webp",
-      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-4.webp"
+      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-1.webp",
+      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-2.webp",
+      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-3.webp",
+      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-4.webp"
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1901709",
