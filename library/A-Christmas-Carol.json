@@ -43,29 +43,29 @@
     "codec": "H.265 HEVC",
     "bitrate": "16.2 Mbps",
     "colorSpace": "BT.709",
-    "hdr": ""
+    "hdr": "SDR"
   },
   "audio": [
     {
       "codec": "AC-3",
-      "bitrate": "640 kbps",
-      "channels": "6",
+      "bitrate": 640,
+      "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Невафильм",
       "language": "Русский"
     },
     {
       "codec": "AC-3",
-      "bitrate": "640 kbps",
-      "channels": "6",
+      "bitrate": 640,
+      "channels": 6,
       "dubType": "Полный дубляж",
       "dubStudio": "Le Doyen",
       "language": "Украинский"
     },
     {
       "codec": "OPUS",
-      "bitrate": "320 kbps",
-      "channels": "6",
+      "bitrate": 320,
+      "channels": 6,
       "dubType": "Оригинал",
       "dubStudio": "",
       "language": "Английский"

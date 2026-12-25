@@ -5,13 +5,66 @@
   "year": "2005",
   "quality": "UHD 2160p",
   "remaster": true,
-  "country": ["США", "Великобритания"],
-  "genres": ["Мультфильм", "Фантастика", "Приключения", "Комедия", "Семейный"],
-  "director": ["Крис Уэдж", "Карлус Салданья"],
-  "actors": ["Юэн Макгрегор", "Робин Уильямс", "Мэл Брукс", "Пола Абдул", "Холли Берри", "Люсиль Блисс", "Терри Брэдшоу", "Джим Бродбент", "Аманда Байнс", "Дрю Кэри"],
+  "country": [
+    "США",
+    "Великобритания"
+  ],
+  "genres": [
+    "Мультфильм",
+    "Фантастика",
+    "Приключения",
+    "Комедия",
+    "Семейный"
+  ],
+  "director": [
+    "Крис Уэдж",
+    "Карлус Салданья"
+  ],
+  "actors": [
+    "Юэн Макгрегор",
+    "Робин Уильямс",
+    "Мэл Брукс",
+    "Пола Абдул",
+    "Холли Берри",
+    "Люсиль Блисс",
+    "Терри Брэдшоу",
+    "Джим Бродбент",
+    "Аманда Байнс",
+    "Дрю Кэри"
+  ],
   "description": "Амбициозный молодой изобретатель Родни мечтает работать на Бигвелда, чья компания производит запасные части для роботов. Однако сейчас ею руководит злодей Поршень, который хочет заставить всех роботов пройти дорогостоящие принудительные обновления. Родни и его друг Тормоз решают остановить Поршня.",
   "poster": "Robots-Poster.webp",
-  "screenshots": ["Robots-1.webp", "Robots-2.webp", "Robots-3.webp", "Robots-4.webp"],
+  "screenshots": [
+    "Robots-1.webp",
+    "Robots-2.webp",
+    "Robots-3.webp",
+    "Robots-4.webp"
+  ],
   "rutracker": "",
-  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884025"
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884025",
+  "video": {
+    "resolution": "3840x2080",
+    "codec": "H.265 HEVC",
+    "colorSpace": "BT.709",
+    "hdr": "SDR",
+    "bitrate": "11.9 Mbps"
+  },
+  "audio": [
+    {
+      "codec": "DTS",
+      "bitrate": 768,
+      "channels": 6,
+      "dubType": "Полный дубляж",
+      "dubStudio": "Central Production International Group",
+      "language": "Russian"
+    },
+    {
+      "codec": "DTS",
+      "bitrate": 768,
+      "channels": 6,
+      "dubType": "Оригинал",
+      "dubStudio": "",
+      "language": "English"
+    }
+  ]
 }

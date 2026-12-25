@@ -1,17 +1,68 @@
 {
-  "id": "Cat-in-the-Hat",
+  "id": "The-Cat-in-the-Hat",
   "title": "The Cat in the Hat",
   "titleRu": "Кот",
   "year": "2003",
   "quality": "UHD 2160p",
   "remaster": true,
-  "country": ["США", "Канада"],
-  "genres": ["Фэнтези", "Комедия", "Приключения", "Семейный"],
-  "director": ["Бо Уэлш"],
-  "actors": ["Майк Майерс", "Алек Болдуин", "Келли Престон", "Дакота Фаннинг", "Спенсер Бреслин", "Эми Хилл", "Шон Хейс", "Даниэль С. Райан", "Тейлор Райс", "Бриттани Оукс"],
+  "country": [
+    "США",
+    "Канада"
+  ],
+  "genres": [
+    "Фэнтези",
+    "Комедия",
+    "Приключения",
+    "Семейный"
+  ],
+  "director": [
+    "Бо Уэлш"
+  ],
+  "actors": [
+    "Майк Майерс",
+    "Алек Болдуин",
+    "Келли Престон",
+    "Дакота Фаннинг",
+    "Спенсер Бреслин",
+    "Эми Хилл",
+    "Шон Хейс",
+    "Даниэль С. Райан",
+    "Тейлор Райс",
+    "Бриттани Оукс"
+  ],
   "description": "Конрад и Салли Валден дома со своей рыбкой одни. На улице дождь и делать решительно нечего. Пока не появляется Кот в Шляпе. Он знакомит детей с их воображением. Поначалу это игры и развлечения, но затем всё выходит из-под контроля, и ему надо исчезнуть до прихода родителей…",
   "poster": "The-Cat-In-The-Hat-Poster.webp",
-  "screenshots": ["The-Cat-In-The-Hat-1.webp", "The-Cat-In-The-Hat-2.webp", "The-Cat-In-The-Hat-3.webp", "The-Cat-In-The-Hat-4.webp"],
+  "screenshots": [
+    "The-Cat-In-The-Hat-1.webp",
+    "The-Cat-In-The-Hat-2.webp",
+    "The-Cat-In-The-Hat-3.webp",
+    "The-Cat-In-The-Hat-4.webp"
+  ],
   "rutracker": "",
-  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1883438"
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1883438",
+  "video": {
+    "resolution": "3840x2080",
+    "codec": "H.265 HEVC",
+    "colorSpace": "BT.709",
+    "hdr": "SDR",
+    "bitrate": ""
+  },
+  "audio": [
+    {
+      "codec": "AC-3",
+      "bitrate": 384,
+      "channels": 6,
+      "dubType": "Полный дубляж",
+      "dubStudio": "Пифагор",
+      "language": "Russian"
+    },
+    {
+      "codec": "DTS",
+      "bitrate": 1509,
+      "channels": 6,
+      "dubType": "Оригинал",
+      "dubStudio": "",
+      "language": "English"
+    }
+  ]
 }

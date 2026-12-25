@@ -43,25 +43,25 @@ const libraryData = [
       "codec": "H.265 HEVC",
       "bitrate": "12.2 Mbps",
       "colorSpace": "BT.709",
-      "hdr": ""
+      "hdr": "SDR"
     },
     "audio": [
-      [
-        "AC-3",
-        "448",
-        "6",
-        "Dub",
-        "Невафильм",
-        "Russian"
-      ],
-      [
-        "OPUS",
-        "320",
-        "7",
-        "Original",
-        "",
-        "English"
-      ]
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 7,
+        "dubType": "Оригинал",
+        "dubStudio": "1",
+        "language": "English"
+      }
     ],
     "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395",
@@ -112,29 +112,29 @@ const libraryData = [
       "codec": "H.265 HEVC",
       "bitrate": "16.2 Mbps",
       "colorSpace": "BT.709",
-      "hdr": ""
+      "hdr": "SDR"
     },
     "audio": [
       {
         "codec": "AC-3",
-        "bitrate": "640 kbps",
-        "channels": "6",
+        "bitrate": 640,
+        "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Невафильм",
         "language": "Русский"
       },
       {
         "codec": "AC-3",
-        "bitrate": "640 kbps",
-        "channels": "6",
+        "bitrate": 640,
+        "channels": 6,
         "dubType": "Полный дубляж",
         "dubStudio": "Le Doyen",
         "language": "Украинский"
       },
       {
         "codec": "OPUS",
-        "bitrate": "320 kbps",
-        "channels": "6",
+        "bitrate": 320,
+        "channels": 6,
         "dubType": "Оригинал",
         "dubStudio": "",
         "language": "Английский"
@@ -175,39 +175,41 @@ const libraryData = [
       "Мусс Диуф"
     ],
     "description": "Царица Египта Клеопатра заключает пари с римским императором Юлием Цезарем о том, что её подданные смогут всего за три месяца построить для него грандиозный дворец. Великой чести руководить строительством удостоен архитектор Нумеробис, которого в случае неудачи бросят на растерзание крокодилам. Понимая, что в такие краткие сроки ему не уложиться, Нумеробис вызывает на помощь своего старого друга друида Панорамикса с зельем, дарующим сверхъестественную силу. А весёлые и находчивые друзья Астерикс и Обеликс сопровождают старца в Египет, чтобы помешать проискам Цезаря, не желающего проигрывать Клеопатре.",
-    "poster": "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-Poster.webp",
+    "poster": "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-1.webp",
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-2.webp",
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-3.webp",
-      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-4.webp"
+      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-1.webp",
+      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-2.webp",
+      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-3.webp",
+      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-4.webp"
     ],
     "video": {
       "resolution": "3840x1648",
       "codec": "H.265 HEVC",
-      "bitrate": "12 Mbps",
+      "bitrate": "13.9 Mbps",
       "colorSpace": "BT.709",
-      "hdr": ""
+      "hdr": "SDR"
     },
     "audio": [
       [
-        "DTS",
-        754,
+        "AC-3",
+        384,
         6,
-        "Dub",
-        "1"
+        "Полный дубляж",
+        "Невафильм",
+        "Russian"
       ],
       [
         "DTS",
-        1510,
+        2121,
         6,
-        "Original",
-        "1"
+        "Оригинал",
+        "",
+        "English"
       ]
     ],
-    "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
+    "rutracker": "",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891663",
-    "quality": ""
+    "quality": "UHD 2160p"
   },
   {
     "id": "Asterix-and-Obelix-vs-Cesar",
@@ -243,15 +245,40 @@ const libraryData = [
       "Сим"
     ],
     "description": "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
-    "poster": "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
+    "poster": "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-1.webp",
-      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-2.webp",
-      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-3.webp",
-      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-4.webp"
+      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-1.webp",
+      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-2.webp",
+      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-3.webp",
+      "images/screenshots/Asterix-and-Obelix-vs-Cesar/Asterix-And-Obelix-Vs-Cesar-4.webp"
     ],
-    "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661"
+    "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661",
+    "video": {
+      "resolution": "3840x1648",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "12 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 754,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Нева-1",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 1510,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "French"
+      }
+    ]
   },
   {
     "id": "Bee-Movie",
@@ -294,94 +321,32 @@ const libraryData = [
       "images/screenshots/Bee-Movie/Bee-Movie-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1875097"
-  },
-  {
-    "id": "Boxtrolls",
-    "title": "The Boxtrolls",
-    "titleRu": "Семейка монстров",
-    "year": "2014",
-    "quality": "UHD 2160p",
-    "remaster": true,
-    "country": [
-      "США"
-    ],
-    "genres": [
-      "Мультфильм",
-      "Фэнтези",
-      "Комедия",
-      "Приключения",
-      "Семейный"
-    ],
-    "director": [
-      "Грэм Эннэбл",
-      "Энтони Стакки"
-    ],
-    "actors": [
-      "Стивен Блум",
-      "Ди Брэдли Бейкер",
-      "Макс Митчелл",
-      "Бен Кингсли",
-      "Джаред Харрис",
-      "Ник Фрост",
-      "Ричард Айоади",
-      "Трэйси Морган",
-      "Ника Футтерман",
-      "Пэт Фрэли"
-    ],
-    "description": "Вместе с семейкой забавных монстров мальчик-сиротка живет в подземных катакомбах. Одежду ему теперь заменяет обычная коробка, зато каждую ночь он может разгуливать по тёмному городу и внушать страх обычным жителям. Однажды парень встречает очаровательную девчушку, которая поможет монстрам справиться со злобным аристократом, объявившем на них охоту.",
-    "poster": "images/screenshots/The-Boxtrolls/The-Boxtrolls-Poster.webp",
-    "screenshots": [
-      "images/screenshots/The-Boxtrolls/The-Boxtrolls-1.webp",
-      "images/screenshots/The-Boxtrolls/The-Boxtrolls-2.webp",
-      "images/screenshots/The-Boxtrolls/The-Boxtrolls-3.webp",
-      "images/screenshots/The-Boxtrolls/The-Boxtrolls-4.webp"
-    ],
-    "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884494"
-  },
-  {
-    "id": "Cat-in-the-Hat",
-    "title": "The Cat in the Hat",
-    "titleRu": "Кот",
-    "year": "2003",
-    "quality": "UHD 2160p",
-    "remaster": true,
-    "country": [
-      "США",
-      "Канада"
-    ],
-    "genres": [
-      "Фэнтези",
-      "Комедия",
-      "Приключения",
-      "Семейный"
-    ],
-    "director": [
-      "Бо Уэлш"
-    ],
-    "actors": [
-      "Майк Майерс",
-      "Алек Болдуин",
-      "Келли Престон",
-      "Дакота Фаннинг",
-      "Спенсер Бреслин",
-      "Эми Хилл",
-      "Шон Хейс",
-      "Даниэль С. Райан",
-      "Тейлор Райс",
-      "Бриттани Оукс"
-    ],
-    "description": "Конрад и Салли Валден дома со своей рыбкой одни. На улице дождь и делать решительно нечего. Пока не появляется Кот в Шляпе. Он знакомит детей с их воображением. Поначалу это игры и развлечения, но затем всё выходит из-под контроля, и ему надо исчезнуть до прихода родителей…",
-    "poster": "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-Poster.webp",
-    "screenshots": [
-      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-1.webp",
-      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-2.webp",
-      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-3.webp",
-      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-4.webp"
-    ],
-    "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1883438"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1875097",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 1510,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Coraline",
@@ -422,7 +387,40 @@ const libraryData = [
       "images/screenshots/Coraline/Coraline-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1873455"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1873455",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Interfilm",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 3449,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Diary-of-a-Wimpy-Kid",
@@ -464,7 +462,32 @@ const libraryData = [
       "images/screenshots/Diary-Of-A-Wimpy-Kid/Diary-Of-A-Wimpy-Kid-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897163"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897163",
+    "video": {
+      "resolution": "3840x2072",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.3 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Многоголосый",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Edward-Scissorhands",
@@ -504,7 +527,64 @@ const libraryData = [
       "images/screenshots/Edward-Scissorhands/Edward-Scissorhands-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1865022"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1865022",
+    "video": {
+      "resolution": "3840x2080",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "12 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Многоголосый",
+        "dubStudio": "ОРТ",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Многоголосый",
+        "dubStudio": "Киномания",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Двухголосый",
+        "dubStudio": "Премьер Видео Фильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Двухголосый",
+        "dubStudio": "Tycoon",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 754,
+        "channels": 6,
+        "dubType": "Одноголосый",
+        "dubStudio": "А.Гаврилов",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 1510,
+        "channels": 4,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Elf",
@@ -547,7 +627,32 @@ const libraryData = [
       "images/screenshots/Elf/Elf-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1899015"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1899015",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.4 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Мост-Видео",
+        "language": "Russian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Epic",
@@ -591,7 +696,40 @@ const libraryData = [
       "images/screenshots/Epic/Epic-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1903075"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1903075",
+    "video": {
+      "resolution": "3840x1600",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.2 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Central Production International Group",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Postmodern",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 8,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Good-Burger",
@@ -631,7 +769,32 @@ const libraryData = [
       "images/screenshots/Good-Burger/Good-Burger-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897164"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1897164",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.4 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Многоголосый",
+        "dubStudio": "СТС",
+        "language": "Russian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Happy-Feet",
@@ -678,7 +841,32 @@ const libraryData = [
       "images/screenshots/Happy-Feet/Happy-Feet-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1877199"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1877199",
+    "video": {
+      "resolution": "3840x1592",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "TrueHD",
+        "bitrate": 1868,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Мосфильм-Мастер",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Happy-Feet-Two",
@@ -724,7 +912,40 @@ const libraryData = [
       "images/screenshots/Happy-Feet-Two/Happy-Feet-Two-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1879390"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1879390",
+    "video": {
+      "resolution": "3840x1632",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Мосфильм-Мастер",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Postmodern",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 2310,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "How-the-Grinch-Stole-Christmas",
@@ -758,15 +979,40 @@ const libraryData = [
       "Минди Стерлинг"
     ],
     "description": "Жил-был в городе Ктограде человечек, и звали его Гринч. Был он весь зеленый и волосатый, никто его не любил. Обиделся Гринч на ктовичей и ушел жить на одинокую, обдуваемую всеми ветрами гору. Сидел там в своей пещере и злился на весь свет. Больше всего Гринч ненавидел Рождество. В то время, как все население Ктограда веселилось от души, барометр и без того всегда плохого настроения Гринча показывал нечто ужасное. Каждое Рождество становилось для зеленого отшельника страшной пыткой. И вот однажды злобный житель горы решил покончить с этим праздником раз и навсегда. Пока беззаботные ктовичи сладко спали в предпраздничную ночь, вероломный Гринч решил украсть у горожан их Рождество.",
-    "poster": "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-Poster.webp",
+    "poster": "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-Poster.webp",
     "screenshots": [
-      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-1.webp",
-      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-2.webp",
-      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-3.webp",
-      "images/screenshots/How-The-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-4.webp"
+      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-1.webp",
+      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-2.webp",
+      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-3.webp",
+      "images/screenshots/How-the-Grinch-Stole-Christmas/How-The-Grinch-Stole-Christmas-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1901709"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1901709",
+    "video": {
+      "resolution": "3840x2072",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.4 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Мосфильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Matilda",
@@ -807,7 +1053,32 @@ const libraryData = [
       "images/screenshots/Matilda/Matilda-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891108"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891108",
+    "video": {
+      "resolution": "3840x1604",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "R5",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 2251,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Megamind",
@@ -853,7 +1124,40 @@ const libraryData = [
       "images/screenshots/Megamind/Megamind-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1887118"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1887118",
+    "video": {
+      "resolution": "3840x1632",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": ""
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Le Doyen",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "TrueHD",
+        "bitrate": 2876,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Monsters-Inc",
@@ -898,7 +1202,32 @@ const libraryData = [
       "images/screenshots/Monsters-Inc/Monsters-Inc-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893989"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893989",
+    "video": {
+      "resolution": "3840x2072",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16.2 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "OPUS",
+        "bitrate": 320,
+        "channels": 7,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Monsters-vs-Aliens",
@@ -941,10 +1270,43 @@ const libraryData = [
       "images/screenshots/Monsters-Vs-Aliens/Monsters-Vs-Aliens-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1886688"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1886688",
+    "video": {
+      "resolution": "3840x1636",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.6 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Postmodern",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "TrueHD",
+        "bitrate": 3380,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
-    "id": "Pee-wee",
+    "id": "Pee-Wee-Big-Adventure",
     "title": "Pee-wee's Big Adventure",
     "titleRu": "Большое приключение Пи-Ви",
     "year": "1985",
@@ -976,13 +1338,38 @@ const libraryData = [
     "description": "Пи-Ви, симпатичнейший бездельник, отправляется в дорогу, где ему предстоит встретить самых неожиданных людей: жуликов, хулиганов, ковбоев, экстравагантных официанток и многих других...",
     "poster": "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure-Poster.webp",
     "screenshots": [
-      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure 1.webp",
-      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure 2.webp",
-      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure 3.webp",
-      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure 4.webp"
+      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure-1.webp",
+      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure-2.webp",
+      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure-3.webp",
+      "images/screenshots/Pee-Wee-Big-Adventure/Pee-Wee-Big-Adventure-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1784480"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1784480",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "16 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Varus Video",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 4119,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Robots",
@@ -1027,7 +1414,32 @@ const libraryData = [
       "images/screenshots/Robots/Robots-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884025"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884025",
+    "video": {
+      "resolution": "3840x2080",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Central Production International Group",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Smeshariki-Nachalo",
@@ -1070,10 +1482,27 @@ const libraryData = [
       "images/screenshots/Smeshariki-Nachalo/Smeshariki-Nachalo-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892199"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892199",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "12.4 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 2472,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "Russian"
+      }
+    ]
   },
   {
-    "id": "surfs-up",
+    "id": "Surfs-Up",
     "title": "Surf's Up",
     "titleRu": "Лови волну!",
     "year": "2007",
@@ -1106,15 +1535,193 @@ const libraryData = [
       "Сал Масикела"
     ],
     "description": "Команда пингвинов-документалистов приглашает зрителей взглянуть за кулисы самого спортивного, драматичного и опасного соревнования серфингистов на планете — Ежегодного Пингвиньего чемпионата мира по серфингу.",
-    "poster": "images/screenshots/Surfs-up/Surfs-up-Poster.webp",
+    "poster": "images/screenshots/Surfs-Up/Surfs-Up-Poster.webp",
     "screenshots": [
-      "images/screenshots/Surfs-up/Surf's Up 1.webp",
-      "images/screenshots/Surfs-up/Surf's Up 2.webp",
-      "images/screenshots/Surfs-up/Surf's Up 3.webp",
-      "images/screenshots/Surfs-up/Surf's Up 4.webp"
+      "images/screenshots/Surfs-Up/Surfs-Up-1.webp",
+      "images/screenshots/Surfs-Up/Surfs-Up-2.webp",
+      "images/screenshots/Surfs-Up/Surfs-Up-3.webp",
+      "images/screenshots/Surfs-Up/Surfs-Up-4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6550075",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1726935"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1726935",
+    "video": {
+      "resolution": "3840x2080",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "22.7 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Многоголосый",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Nevafilm Ukraine",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
+  },
+  {
+    "id": "The-Boxtrolls",
+    "title": "The Boxtrolls",
+    "titleRu": "Семейка монстров",
+    "year": "2014",
+    "quality": "UHD 2160p",
+    "remaster": true,
+    "country": [
+      "США"
+    ],
+    "genres": [
+      "Мультфильм",
+      "Фэнтези",
+      "Комедия",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Грэм Эннэбл",
+      "Энтони Стакки"
+    ],
+    "actors": [
+      "Стивен Блум",
+      "Ди Брэдли Бейкер",
+      "Макс Митчелл",
+      "Бен Кингсли",
+      "Джаред Харрис",
+      "Ник Фрост",
+      "Ричард Айоади",
+      "Трэйси Морган",
+      "Ника Футтерман",
+      "Пэт Фрэли"
+    ],
+    "description": "Вместе с семейкой забавных монстров мальчик-сиротка живет в подземных катакомбах. Одежду ему теперь заменяет обычная коробка, зато каждую ночь он может разгуливать по тёмному городу и внушать страх обычным жителям. Однажды парень встречает очаровательную девчушку, которая поможет монстрам справиться со злобным аристократом, объявившем на них охоту.",
+    "poster": "images/screenshots/The-Boxtrolls/The-Boxtrolls-Poster.webp",
+    "screenshots": [
+      "images/screenshots/The-Boxtrolls/The-Boxtrolls-1.webp",
+      "images/screenshots/The-Boxtrolls/The-Boxtrolls-2.webp",
+      "images/screenshots/The-Boxtrolls/The-Boxtrolls-3.webp",
+      "images/screenshots/The-Boxtrolls/The-Boxtrolls-4.webp"
+    ],
+    "rutracker": "",
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1884494",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "LeDoyen",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 768,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
+  },
+  {
+    "id": "The-Cat-in-the-Hat",
+    "title": "The Cat in the Hat",
+    "titleRu": "Кот",
+    "year": "2003",
+    "quality": "UHD 2160p",
+    "remaster": true,
+    "country": [
+      "США",
+      "Канада"
+    ],
+    "genres": [
+      "Фэнтези",
+      "Комедия",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Бо Уэлш"
+    ],
+    "actors": [
+      "Майк Майерс",
+      "Алек Болдуин",
+      "Келли Престон",
+      "Дакота Фаннинг",
+      "Спенсер Бреслин",
+      "Эми Хилл",
+      "Шон Хейс",
+      "Даниэль С. Райан",
+      "Тейлор Райс",
+      "Бриттани Оукс"
+    ],
+    "description": "Конрад и Салли Валден дома со своей рыбкой одни. На улице дождь и делать решительно нечего. Пока не появляется Кот в Шляпе. Он знакомит детей с их воображением. Поначалу это игры и развлечения, но затем всё выходит из-под контроля, и ему надо исчезнуть до прихода родителей…",
+    "poster": "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-Poster.webp",
+    "screenshots": [
+      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-1.webp",
+      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-2.webp",
+      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-3.webp",
+      "images/screenshots/The-Cat-In-The-Hat/The-Cat-In-The-Hat-4.webp"
+    ],
+    "rutracker": "",
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1883438",
+    "video": {
+      "resolution": "3840x2080",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": ""
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 384,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Пифагор",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 1509,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "The-Great-Mouse-Detective",
@@ -1159,7 +1766,32 @@ const libraryData = [
       "images/screenshots/The-Great-Mouse-Detective/The-Great-Mouse-Detective-4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6916598",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892792"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1892792",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "12.3 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 4304,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Toy-Story",
@@ -1202,10 +1834,27 @@ const libraryData = [
       "images/screenshots/Toy-Story/Toy-Story-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": ""
+    "nnmclub": "",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "15.3 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      }
+    ]
   },
   {
-    "id": "Toy-Story-of-Terror",
+    "id": "Toy-Story-Of-Terror",
     "title": "Toy Story of Terror!",
     "titleRu": "История игрушек и ужасов!",
     "year": "2013",
@@ -1245,7 +1894,40 @@ const libraryData = [
       "images/screenshots/Toy-Story-Of-Terror/Toy-Story-Of-Terror-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891127"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891127",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "14.2 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Le Doyen",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 4317,
+        "channels": 8,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Toy-Story-That-Time-Forgot",
@@ -1289,7 +1971,40 @@ const libraryData = [
       "images/screenshots/Toy-Story-That-Time-Forgot/Toy-Story-That-Time-Forgot-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891124"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891124",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "15.8 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 192,
+        "channels": 2,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Le Doyen",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 4343,
+        "channels": 8,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Toy-Story-Toons-Hawaiian-Vacation",
@@ -1332,7 +2047,40 @@ const libraryData = [
       "images/screenshots/Toy-Story-Toons-Hawaiian-Vacation/Toy-Story-Toons-Hawaiian-Vacation-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891119"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891119",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.8 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Le Doyen",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "TrueHD",
+        "bitrate": 1509,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Toy-Story-Toons-Partysaurus-Rex",
@@ -1377,7 +2125,32 @@ const libraryData = [
       "images/screenshots/Toy-Story-Toons-Partysaurus-Rex/Toy-Story-Toons-Partysaurus-Rex-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891111"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891111",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "15.1 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 5083,
+        "channels": 8,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Toy-Story-Toons-Small-Fry",
@@ -1420,7 +2193,32 @@ const libraryData = [
       "images/screenshots/Toy-Story-Toons-Small-Fry/Toy-Story-Toons-Small-Fry-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891122"
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891122",
+    "video": {
+      "resolution": "3840x2160",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "11.6 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS-HD MA",
+        "bitrate": 4061,
+        "channels": 8,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
+      }
+    ]
   },
   {
     "id": "Wreck-It-Ralph",
@@ -1465,7 +2263,24 @@ const libraryData = [
       "images/screenshots/Wreck-It-Ralph/Wreck-It-Ralph-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": ""
+    "nnmclub": "",
+    "video": {
+      "resolution": "1920x804",
+      "codec": "H.264 AVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "12.9 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      }
+    ]
   },
   {
     "id": "Zootopia",
@@ -1510,6 +2325,23 @@ const libraryData = [
       "images/screenshots/Zootopia/Zootopia-4.webp"
     ],
     "rutracker": "",
-    "nnmclub": ""
+    "nnmclub": "",
+    "video": {
+      "resolution": "1920x804",
+      "codec": "H.264 AVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "8926 kbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      }
+    ]
   }
 ];

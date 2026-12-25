@@ -42,25 +42,25 @@
     "codec": "H.265 HEVC",
     "bitrate": "12.2 Mbps",
     "colorSpace": "BT.709",
-    "hdr": ""
+    "hdr": "SDR"
   },
   "audio": [
-    [
-      "AC-3",
-      "448",
-      "6",
-      "Dub",
-      "Невафильм",
-      "Russian"
-    ],
-    [
-      "OPUS",
-      "320",
-      "7",
-      "Original",
-      "",
-      "English"
-    ]
+    {
+      "codec": "AC-3",
+      "bitrate": 448,
+      "channels": 6,
+      "dubType": "Полный дубляж",
+      "dubStudio": "Невафильм",
+      "language": "Russian"
+    },
+    {
+      "codec": "OPUS",
+      "bitrate": 320,
+      "channels": 7,
+      "dubType": "Оригинал",
+      "dubStudio": "1",
+      "language": "English"
+    }
   ],
   "rutracker": "",
   "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1893395",

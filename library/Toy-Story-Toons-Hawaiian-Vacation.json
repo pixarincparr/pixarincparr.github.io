@@ -5,13 +5,72 @@
   "year": "2011",
   "quality": "UHD 2160p",
   "remaster": true,
-  "country": ["США"],
-  "genres": ["Мультфильм", "Короткометражка", "Фэнтези", "Комедия", "Семейный"],
-  "director": ["Гари Ридстром"],
-  "actors": ["Том Хэнкс", "Тим Аллен", "Джоан Кьюсак", "Кристен Шаал", "Уоллес Шоун", "Эксел Геддес", "Джефф Гарлин", "Эстель Харрис", "Дон Риклз", "Тимоти Далтон"],
+  "country": [
+    "США"
+  ],
+  "genres": [
+    "Мультфильм",
+    "Короткометражка",
+    "Фэнтези",
+    "Комедия",
+    "Семейный"
+  ],
+  "director": [
+    "Гари Ридстром"
+  ],
+  "actors": [
+    "Том Хэнкс",
+    "Тим Аллен",
+    "Джоан Кьюсак",
+    "Кристен Шаал",
+    "Уоллес Шоун",
+    "Эксел Геддес",
+    "Джефф Гарлин",
+    "Эстель Харрис",
+    "Дон Риклз",
+    "Тимоти Далтон"
+  ],
   "description": "Кен и Барби планируют романтический побег в тропический рай, но удастся ли им осуществить задуманное?..",
   "poster": "Toy-Story-Toons-Hawaiian-Vacation-Poster.webp",
-  "screenshots": ["Toy-Story-Toons-Hawaiian-Vacation-1.webp", "Toy-Story-Toons-Hawaiian-Vacation-2.webp", "Toy-Story-Toons-Hawaiian-Vacation-3.webp", "Toy-Story-Toons-Hawaiian-Vacation-4.webp"],
+  "screenshots": [
+    "Toy-Story-Toons-Hawaiian-Vacation-1.webp",
+    "Toy-Story-Toons-Hawaiian-Vacation-2.webp",
+    "Toy-Story-Toons-Hawaiian-Vacation-3.webp",
+    "Toy-Story-Toons-Hawaiian-Vacation-4.webp"
+  ],
   "rutracker": "",
-  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891119"
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1891119",
+  "video": {
+    "resolution": "3840x2160",
+    "codec": "H.265 HEVC",
+    "colorSpace": "BT.709",
+    "hdr": "SDR",
+    "bitrate": "11.8 Mbps"
+  },
+  "audio": [
+    {
+      "codec": "AC-3",
+      "bitrate": 640,
+      "channels": 6,
+      "dubType": "Полный дубляж",
+      "dubStudio": "Невафильм",
+      "language": "Russian"
+    },
+    {
+      "codec": "AC-3",
+      "bitrate": 640,
+      "channels": 6,
+      "dubType": "Полный дубляж",
+      "dubStudio": "Le Doyen",
+      "language": "Ukrainian"
+    },
+    {
+      "codec": "TrueHD",
+      "bitrate": 1509,
+      "channels": 6,
+      "dubType": "Оригинал",
+      "dubStudio": "",
+      "language": "English"
+    }
+  ]
 }

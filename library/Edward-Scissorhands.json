@@ -5,13 +5,93 @@
   "year": "1990",
   "quality": "UHD 2160p",
   "remaster": true,
-  "country": ["США"],
-  "genres": ["Фэнтези", "Драма", "Мелодрама"],
-  "director": ["Тим Бёртон"],
-  "actors": ["Джонни Депп", "Вайнона Райдер", "Дайэнн Уист", "Алан Аркин", "Энтони Майкл Холл", "Роберт Оливери", "Кончата Феррелл", "Кэролайн Аарон", "Дик Энтони Уильямс"],
+  "country": [
+    "США"
+  ],
+  "genres": [
+    "Фэнтези",
+    "Драма",
+    "Мелодрама"
+  ],
+  "director": [
+    "Тим Бёртон"
+  ],
+  "actors": [
+    "Джонни Депп",
+    "Вайнона Райдер",
+    "Дайэнн Уист",
+    "Алан Аркин",
+    "Энтони Майкл Холл",
+    "Роберт Оливери",
+    "Кончата Феррелл",
+    "Кэролайн Аарон",
+    "Дик Энтони Уильямс"
+  ],
   "description": "Старый и одинокий учёный создал человеческое существо. Но не успел доделать его до конца и умер. У сотворённого им молодого человека не хватает рук — вместо них у него нечто вроде ножниц, и он вынужден жить в заброшенном доме в полном одиночестве. Однажды его обнаруживает женщина-коммивояжер и берет к себе жить. В новом доме Эдвард пытается социализироваться.",
   "poster": "Edward-Scissorhands-Poster.webp",
-  "screenshots": ["Edward-Scissorhands-1.webp", "Edward-Scissorhands-2.webp", "Edward-Scissorhands-3.webp", "Edward-Scissorhands-4.webp"],
+  "screenshots": [
+    "Edward-Scissorhands-1.webp",
+    "Edward-Scissorhands-2.webp",
+    "Edward-Scissorhands-3.webp",
+    "Edward-Scissorhands-4.webp"
+  ],
   "rutracker": "",
-  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1865022"
+  "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1865022",
+  "video": {
+    "resolution": "3840x2080",
+    "codec": "H.265 HEVC",
+    "colorSpace": "BT.709",
+    "hdr": "SDR",
+    "bitrate": "12 Mbps"
+  },
+  "audio": [
+    {
+      "codec": "DTS",
+      "bitrate": 768,
+      "channels": 6,
+      "dubType": "Многоголосый",
+      "dubStudio": "ОРТ",
+      "language": "Russian"
+    },
+    {
+      "codec": "AC-3",
+      "bitrate": 384,
+      "channels": 6,
+      "dubType": "Многоголосый",
+      "dubStudio": "Киномания",
+      "language": "Russian"
+    },
+    {
+      "codec": "AC-3",
+      "bitrate": 192,
+      "channels": 2,
+      "dubType": "Двухголосый",
+      "dubStudio": "Премьер Видео Фильм",
+      "language": "Russian"
+    },
+    {
+      "codec": "AC-3",
+      "bitrate": 448,
+      "channels": 6,
+      "dubType": "Двухголосый",
+      "dubStudio": "Tycoon",
+      "language": "Russian"
+    },
+    {
+      "codec": "DTS",
+      "bitrate": 754,
+      "channels": 6,
+      "dubType": "Одноголосый",
+      "dubStudio": "А.Гаврилов",
+      "language": "Russian"
+    },
+    {
+      "codec": "DTS",
+      "bitrate": 1510,
+      "channels": 4,
+      "dubType": "Оригинал",
+      "dubStudio": "",
+      "language": "English"
+    }
+  ]
 }
