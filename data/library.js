@@ -145,7 +145,7 @@ const libraryData = [
     "quality": "UHD 2160p"
   },
   {
-    "id": "Asterix-and-Obelix-Mission-Cleopatra",
+    "id": "Asterix-And-Obelix-Mission-Cleopatra-2",
     "title": "Astérix & Obélix: Mission Cléopâtre",
     "titleRu": "Астерикс и Обеликс: Миссия Клеопатра",
     "year": "2002",
@@ -175,12 +175,12 @@ const libraryData = [
       "Мусс Диуф"
     ],
     "description": "Царица Египта Клеопатра заключает пари с римским императором Юлием Цезарем о том, что её подданные смогут всего за три месяца построить для него грандиозный дворец. Великой чести руководить строительством удостоен архитектор Нумеробис, которого в случае неудачи бросят на растерзание крокодилам. Понимая, что в такие краткие сроки ему не уложиться, Нумеробис вызывает на помощь своего старого друга друида Панорамикса с зельем, дарующим сверхъестественную силу. А весёлые и находчивые друзья Астерикс и Обеликс сопровождают старца в Египет, чтобы помешать проискам Цезаря, не желающего проигрывать Клеопатре.",
-    "poster": "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-Poster.webp",
+    "poster": "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-1.webp",
-      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-2.webp",
-      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-3.webp",
-      "images/screenshots/Asterix-and-Obelix-Mission-Cleopatra/Asterix-And-Obelix-Mission-Cleopatra-4.webp"
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-1.webp",
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-2.webp",
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-3.webp",
+      "images/screenshots/Asterix-And-Obelix-Mission-Cleopatra-2/Asterix-And-Obelix-Mission-Cleopatra-4.webp"
     ],
     "video": {
       "resolution": "3840x1648",
