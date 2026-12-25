@@ -212,7 +212,7 @@ const libraryData = [
     "quality": "UHD 2160p"
   },
   {
-    "id": "Asterix-And-Obelix-vs-Cesar-2",
+    "id": "Asterix-And-Obelix-Vs-Cesar",
     "title": "Asterix et Obelix contre Cesar",
     "titleRu": "Астерикс и Обеликс против Цезаря",
     "year": "1999",
@@ -245,12 +245,12 @@ const libraryData = [
       "Сим"
     ],
     "description": "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
-    "poster": "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
+    "poster": "images/screenshots/Asterix-and-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
     "screenshots": [
-      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-1.webp",
-      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-2.webp",
-      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-3.webp",
-      "images/screenshots/Asterix-And-Obelix-vs-Cesar-2/Asterix-And-Obelix-Vs-Cesar-4.webp"
+      "images/screenshots/Asterix-and-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-1.webp",
+      "images/screenshots/Asterix-and-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-2.webp",
+      "images/screenshots/Asterix-and-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-3.webp",
+      "images/screenshots/Asterix-and-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-4.webp"
     ],
     "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
     "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661",
