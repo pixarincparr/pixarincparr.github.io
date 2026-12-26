@@ -212,6 +212,75 @@ const libraryData = [
     "quality": "UHD 2160p"
   },
   {
+    "id": "Asterix-And-Obelix-Vs-Cesar",
+    "title": "Asterix et Obelix contre Cesar",
+    "titleRu": "Астерикс и Обеликс против Цезаря",
+    "year": "1999",
+    "quality": "UHD 2160p",
+    "remaster": true,
+    "country": [
+      "Германия",
+      "Франция",
+      "Италия"
+    ],
+    "genres": [
+      "Фэнтези",
+      "Комедия",
+      "Приключения",
+      "Семейный"
+    ],
+    "director": [
+      "Клод Зиди"
+    ],
+    "actors": [
+      "Кристиан Клавье",
+      "Жерар Депардье",
+      "Роберто Бениньи",
+      "Мишель Галабрю",
+      "Клод Пьеплю",
+      "Даниэль Прево",
+      "Пьер Пальмад",
+      "Летиция Каста",
+      "Ариель Домбаль",
+      "Сим"
+    ],
+    "description": "В 50-м году до нашей эры римский император Юлий Цезарь покорил Галлию. Только жители одной маленькой деревеньки отказались платить налоги римлянам, ведь у них есть волшебный напиток, с помощью которого они с лёгкостью могут дать отпор римским легионам. А однажды неразлучные друзья Астерикс и Обеликс и вовсе бросают вызов самому Цезарю.",
+    "poster": "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-Poster.webp",
+    "screenshots": [
+      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-1.webp",
+      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-2.webp",
+      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-3.webp",
+      "images/screenshots/Asterix-And-Obelix-Vs-Cesar/Asterix-And-Obelix-Vs-Cesar-4.webp"
+    ],
+    "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6618101",
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1751661",
+    "video": {
+      "resolution": "3840x1648",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "12 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "DTS",
+        "bitrate": 754,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Нева-1",
+        "language": "Russian"
+      },
+      {
+        "codec": "DTS",
+        "bitrate": 1510,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "French"
+      }
+    ]
+  },
+  {
     "id": "Bee-Movie",
     "title": "Bee Movie",
     "titleRu": "Би Муви: Медовый заговор",
@@ -1429,6 +1498,83 @@ const libraryData = [
         "dubType": "Оригинал",
         "dubStudio": "",
         "language": "Russian"
+      }
+    ]
+  },
+  {
+    "id": "Surfs-Up",
+    "title": "Surf's Up",
+    "titleRu": "Лови волну!",
+    "year": "2007",
+    "quality": "UHD 2160p",
+    "remaster": true,
+    "country": [
+      "США",
+      "Канада",
+      "Франция"
+    ],
+    "genres": [
+      "Мультфильм",
+      "Комедия",
+      "Семейный"
+    ],
+    "director": [
+      "Эш Браннон",
+      "Крис Бак"
+    ],
+    "actors": [
+      "Шайа ЛаБаф",
+      "Джефф Бриджес",
+      "Зои Дешанель",
+      "Джон Хидер",
+      "Джеймс Вудс",
+      "Дидрих Бадер",
+      "Марио Кантоне",
+      "Келли Слэйтер",
+      "Роб Мачадо",
+      "Сал Масикела"
+    ],
+    "description": "Команда пингвинов-документалистов приглашает зрителей взглянуть за кулисы самого спортивного, драматичного и опасного соревнования серфингистов на планете — Ежегодного Пингвиньего чемпионата мира по серфингу.",
+    "poster": "images/screenshots/Surfs-Up/Surfs-Up-Poster.webp",
+    "screenshots": [
+      "images/screenshots/Surfs-Up/Surfs-Up-1.webp",
+      "images/screenshots/Surfs-Up/Surfs-Up-2.webp",
+      "images/screenshots/Surfs-Up/Surfs-Up-3.webp",
+      "images/screenshots/Surfs-Up/Surfs-Up-4.webp"
+    ],
+    "rutracker": "https://rutracker.org/forum/viewtopic.php?t=6550075",
+    "nnmclub": "https://nnmclub.to/forum/viewtopic.php?t=1726935",
+    "video": {
+      "resolution": "3840x2080",
+      "codec": "H.265 HEVC",
+      "colorSpace": "BT.709",
+      "hdr": "SDR",
+      "bitrate": "22.7 Mbps"
+    },
+    "audio": [
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Многоголосый",
+        "dubStudio": "Невафильм",
+        "language": "Russian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 448,
+        "channels": 6,
+        "dubType": "Полный дубляж",
+        "dubStudio": "Nevafilm Ukraine",
+        "language": "Ukrainian"
+      },
+      {
+        "codec": "AC-3",
+        "bitrate": 640,
+        "channels": 6,
+        "dubType": "Оригинал",
+        "dubStudio": "",
+        "language": "English"
       }
     ]
   },
